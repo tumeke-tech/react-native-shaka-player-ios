@@ -1,6 +1,6 @@
 import React from "react";
 import type { ComponentType } from "react";
-import type { HostComponent, ViewProps } from "react-native";
+import type { ViewProps } from "react-native";
 import codegenNativeComponent from "react-native/Libraries/Utilities/codegenNativeComponent";
 import codegenNativeCommands from "react-native/Libraries/Utilities/codegenNativeCommands";
 import type {
@@ -83,7 +83,4 @@ export const Commands: NativeCommands = codegenNativeCommands<NativeCommands>({
   supportedCommands: ["play", "pause", "stop", "seek", "rerender"],
 });
 
-export default codegenNativeComponent<NativeProps>(
-  "RNShakaPlayer",
-  // eslint-disable-next-line prettier/prettier
-) as HostComponent<NativeProps>;
+export default codegenNativeComponent<NativeProps>("RNShakaPlayer");

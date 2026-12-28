@@ -1,6 +1,6 @@
 {
   "name": "@tumeke/react-native-shaka-player-ios",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Shaka Player Embedded component for React-Native (iOS only)",
   "main": "lib/commonjs/index",
   "module": "lib/module/index",
@@ -14,6 +14,8 @@
     "src",
     "ios",
     "RNShakaPlayer.podspec",
+    "Package.swift",
+    "spm/autolinking-plugin.js",
     "scripts/install_shaka_framework.rb",
     "README.md"
   ],
@@ -45,6 +47,10 @@
         "jsSrcsDir": "src"
       }
     ]
+  },
+  "swiftpmConfig": {
+    "name": "RNShakaPlayer",
+    "autolinkingPlugin": "./spm/autolinking-plugin.js"
   },
   "scripts": {
     "typescript": "tsc --noEmit",

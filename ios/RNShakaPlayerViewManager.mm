@@ -1,6 +1,6 @@
 #import "RNShakaPlayerViewManager.h"
 #import "RNShakaPlayer.h"
-#import "RCTUIManager.h"
+#import <React/RCTUIManager.h>
 #import <React/RCTViewManager.h>
 
 @interface RNShakaPlayerViewManager ()
