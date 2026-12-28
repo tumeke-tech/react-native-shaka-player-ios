@@ -8,7 +8,11 @@
 #import <react/renderer/components/RNShakaPlayerSpec/Props.h>
 #import <react/renderer/components/RNShakaPlayerSpec/RCTComponentViewHelpers.h>
 
+#if __has_include(<React/RCTFabricComponentsPlugins.h>)
+#import <React/RCTFabricComponentsPlugins.h>
+#else
 #import "RCTFabricComponentsPlugins.h"
+#endif
 
 using namespace facebook::react;
 

@@ -22,6 +22,19 @@ cd ios && pod install
 
 The podspec vendors `ShakaPlayerEmbedded.xcframework` and `ShakaPlayerEmbedded.FFmpeg.xcframework` and requires iOS 13.0 or later.
 
+### Swift Package Manager (React Native 0.88+)
+
+The package also ships a `Package.swift` for apps that use React Native's SwiftPM setup
+(`npx react-native spm add`). No app configuration is needed: on `spm add`, `spm update`
+and the Xcode "Sync SPM Autolinking" build phase, `spm/autolinking-plugin.js`
+
+1. downloads Shaka Player Embedded and builds the two xcframeworks in `apple/`
+   (the same `scripts/install_shaka_framework.rb` the podspec runs; skipped when they exist),
+2. links the package into the app's SwiftPM graph.
+
+Both frameworks are dynamic and are embedded in the app. Under SwiftPM the package requires
+iOS 15.1 or later. `ruby` must be on the `PATH` for the first download.
+
 ## Usage
 
 ```tsx
